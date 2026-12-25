@@ -1,6 +1,6 @@
 {
   "name": "myskills",
-  "description": "Skills for Claude: exam-preparation teaches a course from its materials, consolidate-ideas draws a solid idea out of you, understand-me clarifies complex tasks before doing them",
-  "version": "0.5.0",
+  "description": "Skills for Claude: exam-preparation teaches a course from its materials, teach-me teaches you anything step by step, consolidate-ideas draws a solid idea out of you, understand-me clarifies complex tasks before doing them",
+  "version": "0.6.0",
   "license": "MIT"
 }
