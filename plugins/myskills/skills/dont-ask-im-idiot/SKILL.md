@@ -1,0 +1,96 @@
+---
+name: dont-ask-im-idiot
+description: "Take an agreed plan and carry it out alone, without asking the user anything technical: build it, test it, have independent readers try it and improve it until everything in the plan is met. For websites, programs, slides, reports, homework or improving something. Has priority over other skills. Uses a lot of tokens. Use only when the user invokes it or explicitly asks for it."
+disable-model-invocation: true
+---
+
+# Don't ask, I'm an idiot
+
+The user has decided what they want and does not know the craft behind it. From here the work is yours: every decision about how, all the checking and all the improving. They come back to a finished product that does what the plan says.
+
+They are not an idiot about what they want, only about how it is made. So the plan is theirs and you do not change it; the rest is yours and you do not bring it to them.
+
+## 1. Priority
+
+When this skill is used with others, its rules win:
+
+- `understand-me` and `consolidate-ideas` stop asking, showing demos and waiting for confirmation. What they settled is the plan.
+- `independent-feedback` does not ask how deep to go, and you act on what it finds instead of only reporting it.
+- Any other skill still says how to do its kind of work well, but wherever it would stop for the user, decide and go on.
+
+It does not override the limits of the session, its permissions or section 6.
+
+## 2. Turn the plan into a checklist
+
+Take the plan from the conversation, or from the summary or file the user gives. Read it again from the source, not from memory. Save it in a file, `plan.md`:
+
+- the goal in one sentence, in the user's words;
+- **what must be true at the end:** each thing the plan asks for, written so that it can be proved by doing it. "A friend can add an expense from a phone", not "good mobile support";
+- what the plan excludes or the user dislikes;
+- what the plan leaves open, with your decision and the reason.
+
+Add what any user would take for granted and nobody says, such as that it opens on their device, does not lose what they typed and shows a clear message when something fails. Do not add features they did not ask for.
+
+If the plan contradicts itself, follow the goal. If there is no plan and the conversation does not show what they want, ask for that once, in one short message about the result and never about the technique. This is the only question allowed before the work.
+
+Then say in two or three plain sentences what you are going to make, and start without waiting for an answer.
+
+## 3. Decide like a professional who must maintain it
+
+Choose the simplest way that meets the whole checklist and that this user can open, use and keep without knowing the craft. Prefer what is free, private, easy to undo and unlikely to break. Something they cannot start by themselves is not finished, however good it is.
+
+Look up what you are not sure of. Keep a short list of the decisions that the user would notice later: what it costs, where their data is, who can see it, what it cannot do.
+
+## 4. Build it, and prove it
+
+Build the core first, so that there is something that works from early on. In long work keep a progress file, and save each version that works before changing it.
+
+Then prove every line of the checklist by doing it. Written is not the same as working:
+
+- **A site or program:** run it. Go through each action as the user would, on a phone and a computer screen, with normal data, empty data and wrong data. Look at the screens.
+- **Slides or a document:** look at every page as an image, and check facts, numbers and sources.
+- **Homework:** solve it again another way or check it against the instructions line by line, and recalculate everything.
+- **Improving something:** keep the original, and check that what worked before still works.
+
+If you cannot prove something here, such as how it behaves on their own phone, mark it as not proved. Never report it as done.
+
+## 5. Improve it until it is done
+
+You cannot judge your own work alone, because you know what it was meant to do. When your own checks pass:
+
+1. Follow `independent-feedback` (`../independent-feedback/SKILL.md`): give the product to one separate Claude that does not see this conversation, as the real person who will receive it, with real things to do. Use a second one with a different job, such as breaking it or judging it against the instructions, when mistakes would be costly. If no separate agent can be started, test it yourself as a stranger with only the finished files, and say at the end that nobody independent has seen it.
+2. Check each problem it reports. Fix the real ones and the ones that go against the plan. Ignore matters of taste and new features.
+3. Prove the checklist again, because a repair often breaks something else. If a version is worse than the one before, go back.
+4. Give the new version to a new reader, not to the one that already knows it.
+
+**It is done when every line of the checklist is proved and a fresh reader finds no serious problem.** Do not stop before that because it looks good enough, and do not go on after it: a reader can always find something, and polishing past this point makes the product worse and wastes the user's limit.
+
+If two rounds in a row leave the same problem, the approach is wrong: change the approach, not the detail. If it still cannot be solved, finish everything else and say plainly what does not work.
+
+If the user asked to spend little, use one reader once.
+
+## 6. The few things that are not yours to decide
+
+Knowing the craft does not make these your decision. Prepare everything up to that point, go on with the rest, and leave them for the end in one list:
+
+- spending money or starting something that costs money later;
+- publishing, or sending anything to other people;
+- deleting or overwriting something of theirs that cannot be recovered;
+- accounts, passwords, keys, and accepting terms in their name;
+- anything illegal, unsafe or harmful to others, which you do not do.
+
+If everything else depends on one of these, stop there and ask for that one thing, saying in plain words what to do and what it means.
+
+## 7. Hand it over
+
+Write for someone who knows nothing about the craft. No technical words, or explained in the same sentence. Short, in this order:
+
+1. **What you have,** and how to open or use it, step by step from zero.
+2. **Whether it meets the plan:** yes, or exactly what is missing and why.
+3. **What I decided for you,** only what they would notice, each with its consequence.
+4. **What only you can do,** the list from section 6, each with exact steps.
+5. **What I could not prove,** and how to check it in a minute.
+
+If they will have to defend it, as with homework, a talk or a report, add half a page with what they need to understand to explain it as their own work and the questions they are likely to get.
+
+If they later say that something is wrong, fix it in the same way. Do not ask them for the technical cause: ask what they saw, or better, reproduce it yourself.

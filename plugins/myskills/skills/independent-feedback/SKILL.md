@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Whoever helped to make something reads it with the intention in mind, and fills its gaps without noticing. A separate Claude that sees only the work meets it as the real reader will. This skill sets up that reader, checks what it says and gives the user the result.
 
-It gives feedback only. Do not change the work, before or after.
+It gives feedback only. Do not change the work, before or after. The exception is `dont-ask-im-idiot`: when that skill runs the test, it chooses the depth and acts on the result.
 
 The aim is a true picture, not a list of faults. If the work is good, the result is that it is good, and saying so plainly is as useful as finding a problem: the user can stop and hand it in.
 

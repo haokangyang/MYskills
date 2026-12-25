@@ -1,6 +1,6 @@
 {
   "name": "myskills",
-  "description": "Skills for Claude: exam-preparation teaches a course from its materials, teach-me teaches you anything step by step, consolidate-ideas draws a solid idea out of you, understand-me clarifies complex tasks before doing them, independent-feedback has separate Claudes test your work",
-  "version": "0.8.1",
+  "description": "Skills for Claude: exam-preparation teaches a course from its materials, teach-me teaches you anything step by step, consolidate-ideas draws a solid idea out of you, understand-me clarifies complex tasks before doing them, dont-ask-im-idiot carries out the plan alone, independent-feedback has separate Claudes test your work",
+  "version": "0.9.0",
   "license": "MIT"
 }

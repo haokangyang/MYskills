@@ -1,6 +1,6 @@
 # MYskills
 
-Five skills for [Claude](https://claude.ai). A skill is a set of instructions that Claude follows for one kind of work, so that you do not have to explain it every time. You install them once and get all five.
+Six skills for [Claude](https://claude.ai). A skill is a set of instructions that Claude follows for one kind of work, so that you do not have to explain it every time. You install them once and get all six.
 
 The instructions are in English; Claude answers in your own language.
 
@@ -10,6 +10,7 @@ The instructions are in English; Claude answers in your own language.
 | **Learn anything.** Teaches in the chat, one small piece at a time, and changes the explanation until it works | `/teach-me` |
 | **Work out an idea you do not have clear yet.** Asks and criticises until you see what you want and how to do it, then makes it | `/consolidate-ideas` |
 | **Get a complex task done right.** You know what you want; it makes sure that Claude has understood it before starting | `/understand-me` |
+| **Have the plan done for you.** You agreed what you want but do not know how it is made; it decides, builds, tests and improves alone until the plan is met | `/dont-ask-im-idiot` |
 | **Know if your work is good.** Separate Claudes read it as your teacher or client would, and tell you what fails | `/independent-feedback` |
 
 ## Install
@@ -18,7 +19,7 @@ On a computer, in the Claude website or desktop app:
 
 1. Open [claude.ai/plugins](https://claude.ai/plugins).
 2. Select **Add › Add marketplace** and enter `haokangyang/MYskills`.
-3. Find **Myskills** and install it. All five skills come with it.
+3. Find **Myskills** and install it. All six skills come with it.
 4. In **Settings › Capabilities**, turn on code execution and file creation. Claude needs it to make files such as PDFs.
 
 To check that it worked, type `/teach-me` in a new chat: it should appear in the list.
@@ -31,14 +32,16 @@ If you use Claude through a company or university, an administrator may have to 
 - Attach your slides and past exams, then: "Help me prepare for this exam"
 - `/consolidate-ideas` I want to do a presentation about the environment
 - `/understand-me` I need a sales report for a restaurant
+- When the plan is clear, in the same chat: `/dont-ask-im-idiot`
 - Attach your finished work, then: `/independent-feedback` My teacher will read this
 
 ## Good to know
 
-- **Usage.** These skills do long, careful work, so they use up your Claude limit faster than a normal question. The heaviest are `independent-feedback`, which asks first how deep to go, and `exam-preparation`, which writes a whole book.
+- **Usage.** These skills do long, careful work, so they use up your Claude limit faster than a normal question. The heaviest are `dont-ask-im-idiot`, which works until everything is met, `exam-preparation`, which writes a whole book, and `independent-feedback`, which asks first how deep to go.
 - **exam-preparation** needs your course materials. Model answers are written in the language of the exam. It is the only one that can also start without its command, when you ask for help with an exam.
 - **teach-me** works with or without your own materials. After each piece you choose: I'm lost, I'll explain it, test me, or go on.
 - **consolidate-ideas and understand-me** can be used together: type both commands. The idea is worked out first, and then the details of the task.
+- **From idea to product:** `/consolidate-ideas`, then `/understand-me`, then `/dont-ask-im-idiot`. It stops asking you about the technique, but not about money, publishing, deleting or your accounts.
 - **independent-feedback** does not change your work, and its readers are not real people. It is good at finding what is unclear or wrong, not at predicting your mark.
 
 ## Claude Code

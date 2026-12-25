@@ -121,6 +121,10 @@ If the user wants to leave earlier, look at what they are asking for:
 
 See `references/example.md` for how a session sounds.
 
+## Together with dont-ask-im-idiot
+
+Once there is a plan, its rules win: no more questions, and that skill carries it out. If the user asks for a plan to hand over, give the final card with the chosen way, its steps, what was dropped and what is still open.
+
 ## Together with understand-me
 
 If the user invokes both, or names `understand-me` here, run one session, not two. If its instructions are not loaded, read `../understand-me/SKILL.md`.
