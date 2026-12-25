@@ -10,6 +10,8 @@ Whoever helped to make something reads it with the intention in mind, and fills 
 
 It gives feedback only. Do not change the work, before or after.
 
+The aim is a true picture, not a list of faults. If the work is good, the result is that it is good, and saying so plainly is as useful as finding a problem: the user can stop and hand it in.
+
 It works for anything that someone else will read, watch or use: homework, reports, slides, letters, applications, web pages, spreadsheets, code, instructions.
 
 ## 1. Settle the test
@@ -46,7 +48,7 @@ This decides whether the feedback is any good. "You are a teacher, what do you t
 
 - **The receiver** meets the work once, in the real situation, and does the task. It gets no list of questions, because a real reader has none.
 - **The examiner** gets the standard and the yes-or-no questions, and judges each with evidence.
-- **The checker** ignores style and tries to break the content: recalculates numbers, checks that sources and data say what is claimed, looks for contradictions and gaps in the reasoning, and names the three hardest questions someone could ask.
+- **The checker** ignores style and tries to break the content: recalculates numbers, checks that sources and data say what is claimed, looks for contradictions and gaps in the reasoning, and names the hardest questions someone could ask, if the work leaves any unanswered. If the content holds, it says that it holds and what it verified.
 
 **No hints.** Leave out who made the work, what it was meant to say, your opinion, the user's worry and the history. "We improved this" already changes the judgement.
 
@@ -69,7 +71,7 @@ Start each reader as a separate agent that does not receive this conversation. G
 > 4. What works and must not be touched, and why.
 > 5. What you could not judge.
 >
-> Do not soften it, and do not invent problems to fill the list. "Nothing serious" is a valid answer.
+> Do not soften it, and do not go looking for faults to have something to say. If it is good, say that it is good and why. An empty point 3 is a valid answer.
 
 **If you cannot start separate agents,** do not play the reader yourself: you know too much. Give the user the brief, filled in and ready to paste into a new chat together with the file, one chat per reader, and offer to check the answers when they bring them back.
 
@@ -90,7 +92,7 @@ Discard what is false and keep what is uncomfortable. If you helped to make the 
 In the user's language, short, as one report and not one per reader:
 
 1. **What the reader understood,** next to what the user wanted to say, and whether the task worked.
-2. **What to fix,** the most serious first, usually no more than five points. For each: the place, what happens to the reader there, and the direction of a solution in a few words. Do not write the replacement text.
+2. **What to fix,** only if something needs it, the most serious first, never more than five points. If nothing does, say first of all that it is ready, and leave this part out. Do not promote a matter of taste to fill it. For each: the place, what happens to the reader there, and the direction of a solution in a few words. Do not write the replacement text.
 3. **Matters of taste,** in one line, if there are any.
 4. **What to leave as it is.**
 5. **What this test cannot tell.** The readers are Claudes, not the real person. They are good at finding what is unclear, missing, wrong or contradictory, and poor at predicting a mark or how a real person will feel. For something important, suggest the one question worth asking a real person.
