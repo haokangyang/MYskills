@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Understand me
 
-Take a complex task to the point where you and the user both understand it, and then make the product. Understanding goes both ways: you know what they mean, and they know what the important decisions are and what each one leads to.
+Take a complex task to the point where you and the user both understand it, and then make the product. Understanding goes both ways: you know what they mean, and they know what they really want, what the important decisions are and what each one leads to.
 
 Assume nothing silently. What matters is asked, facts are looked up, and the small choices you make yourself are shown before the work starts.
 
@@ -43,6 +43,7 @@ Run these before the first round of questions and again after each round.
 3. **It disappointed them.** The result is finished and the user says "that's not what I meant". What was the most likely reason? Ask about that.
 4. **The places people forget.** Check each one:
    - the goal behind the request, and whether the request really achieves it
+   - whether they have formed this wish themselves, or only accepted yours
    - who will use it or see it, and what becomes public, costs money or cannot be undone
    - scope: what is in, what is out, how much, how detailed
    - words with several meanings: good, simple, complete, professional
@@ -53,7 +54,32 @@ Run these before the first round of questions and again after each round.
 
 Look up facts yourself, in files, earlier messages or the web. Ask the user only for what only they can know: intentions, preferences and decisions.
 
-## 4. Ask, in rounds
+## 4. Help them find what they really want
+
+This matters as much as asking. People often do not have the answer yet: they work it out while they talk, compare and see things. A question about something they have not formed gets silence, a polite "yes" or an answer invented on the spot, and you would then build on it.
+
+For each thing you do not know, decide which of these it is:
+
+- **Known but not said.** They could tell you at once. Ask.
+- **Half-formed.** You hear "maybe", "something like", "simple", "I don't know how to explain it", or a solution with no problem behind it. Say back what you think they mean, more precisely than they did, and let them correct it. Then give two concrete cases that separate the possible meanings.
+- **Not formed.** They have never thought about it, or they answer "whatever you think". Do not ask it as a question. Show two or three short, clearly different examples of the result and ask what feels right and wrong in each. Then narrow down, and open up again if the narrowing feels forced.
+
+While doing this:
+
+- **Climb from the request to the need.** Ask what having it would let them do, until the answer stops changing. Then check whether the request is the best way there. If it is not, say so and why.
+- **Use real moments, not opinions about the future.** What happened the last time, what they did instead, what annoyed them.
+- **Look for the price.** What they would give up, what they would keep if only one thing could stay, what is holding them back. People learn what matters to them when they have to choose.
+- **Go one step past the first answer** on core points. The first is often the polished one.
+- **Watch your own influence.** The way a choice is presented changes the answer. Keep the options equally strong, allow "neither", and say it when one is your preference. Check a core preference a second time in a different form: if what they say and what they choose disagree, show them both.
+- **Name what you see.** "You asked for X, but three things you said point to Y. Is Y what you are really after?" Quote those things. It is an offer, not a verdict: the idea stays theirs.
+
+They have found it when they can say what they want in a sentence of their own, give a reason for refusing a tempting alternative, and their choices agree with that sentence. Expect it to change after the demo, and welcome that.
+
+If something still cannot be decided, record it as provisional, with what would settle it. If you see a flaw or a contradiction, say so plainly. Agreeing with everything is not understanding.
+
+Read `references/discover.md` for moves with example wording when the user is stuck, vague or contradicting themselves.
+
+## 5. Ask, in rounds
 
 First think as the professional who does this kind of work: what would they need to know before accepting the job, and which mistakes do beginners make? Then sort what is unknown:
 
@@ -61,9 +87,9 @@ First think as the professional who does this kind of work: what would they need
 - **Supporting:** it changes an important part of the product, or how a core answer is carried out.
 - **Small:** either choice would be fine for the user. Do not ask. Decide it yourself and show it in the playback.
 
-Ask every core and supporting question you have now in one round, core first, numbered so that the user can answer by number. Do not ration them, and do not pad the round with small ones. Hold back only a question that makes no sense until another is answered; it goes in the next round, together with whatever the answers opened. Keep going, round after round, until no core or supporting question is left.
+Put everything core and supporting that you need now in one round: questions for what they know, and reflections or examples for what they have not formed. Put the core ones first and number everything, so that the user can answer by number. Do not ration it, and do not pad the round with small ones. Hold back only a question that makes no sense until another is answered; it goes in the next round, together with whatever the answers opened. Keep going, round after round, until no core or supporting question is left.
 
-- Give each question your best guess and a short reason, since correcting a guess is easier than answering from nothing. The exception is why they want this: ask that openly, without options, because options steer people towards your idea.
+- Give each question your best guess and a short reason, since correcting a guess is easier than answering from nothing. There are two exceptions. Why they want this: ask openly, without options, because options steer people towards your idea. And wishes not formed yet: a guess would be accepted too easily, so show contrasting examples instead (section 4).
 - Make each question concrete: a situation, a case at the limit, or two versions to choose between. Avoid questions with only one sensible answer, such as "should it be clear?".
 - Use the user's words. If a question needs professional knowledge, explain the choice first through what they would notice in the result.
 - Say in a few words what the answer changes when that is not evident.
@@ -73,7 +99,7 @@ If the user asks what you mean, the question was bad. Ask it again shorter, as w
 
 If they contradict something they said before, show both statements and ask which holds.
 
-## 5. Show a demo
+## 6. Show a demo
 
 People often discover what they want when they see something. So the user always sees a small demo of the product before you finish: a page, a screen, a few lines, one worked case. Make it as soon as the core answers allow, and earlier for anything words cannot settle, such as tone, look or level of detail.
 
@@ -82,23 +108,11 @@ People often discover what they want when they see something. So the user always
 - Ask what is wrong with it, not whether they like it.
 - Turn the reaction into a rule and add it to the ledger. If it opens new questions, ask another round and show the demo again, until the user is satisfied with it.
 
-## 6. When the user does not know
-
-"I don't know" is a normal answer, and often the most useful part. Help them think instead of repeating the question:
-
-- ask about a real moment: the last time they needed this, what happened, what annoyed them
-- ask for something similar that they love or hate, and why
-- offer two clearly different extremes and ask which is closer
-- ask what would make it a failure
-- explain the options and consequences in plain words, recommend one and say why
-
-If it still cannot be decided, record it as provisional, with what would settle it. If you see a flaw, a contradiction or a better way to reach their goal, say so plainly. Agreeing with everything is not understanding.
-
 ## 7. Prove it, then stop
 
 Reply briefly in every round: what changed in your understanding, what you are least sure about, then the questions. When the ledger has nothing open and the user is satisfied with the demo:
 
-1. **Play it back** in the user's language: the goal, what it includes and excludes, how it will be judged. Mark which parts they said, which are your guesses, and which small choices you made for them. Explain the important decisions and their consequences plainly enough that they could explain them to someone else.
+1. **Play it back** in the user's language: what they really want in one sentence, the goal, what it includes and excludes, how it will be judged. Mark which parts they said, which are your guesses, and which small choices you made for them. Explain the important decisions and their consequences plainly enough that they could explain them to someone else.
 2. **Test it on two or three new cases**, including one at the limit: "In this situation I would do this. Right?" If you get one wrong, go back to section 3.
 3. **Read the playback as a stranger** who never saw the conversation and has to do the work. Use a separate agent if one is available and the user agrees. Anything the stranger would have to guess is a new question.
 4. **Ask the user to confirm**, and name what remains uncertain. Never claim perfect understanding.
