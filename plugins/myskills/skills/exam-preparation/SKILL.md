@@ -43,13 +43,13 @@ Order chapters by dependency, even if the slides use another order.
 
 ## 4. Stop once
 
-Show the student, in one message:
+Show the student, in one short message:
 
 - the outline as a connected line of reasoning: "A gives us X, but not Y, so we need B";
 - what is left out, and any error found in the materials;
 - an offer of an optional sample: one real concept of medium difficulty, one or two pages, in the final format.
 
-Write the sample only if they want it. Record their feedback in the course map as rules, so that it still applies in the last chapter. After they approve, write the whole book without stopping again.
+Write the sample only if they want it, and apply the checks of section 6 to it before showing it: it stands alone, so every formula in it is derived there or restated with where it comes from. Their reaction to it is part of this stop. Record their feedback in the course map as rules, so that it still applies in the last chapter. After they approve, write the whole book without stopping again, unless something core appears that the outline does not settle.
 
 ## 5. Write the book
 
@@ -77,7 +77,7 @@ The example is what turns a theory that is still foggy into one that is understo
 
 Use one main example through the chapter, preferably the teacher's, explained again step by step. Give a concept its own small example when the main one does not fit it. In non-numerical subjects an example is a real case, text or event.
 
-Do not add exercises unless asked. Use past exam questions as examples instead: how this theory appears in the exam, how to recognise it, and a model answer. Place each one at the end of the first chapter where everything it needs has been taught, not in a separate chapter at the end.
+Do not add exercises unless asked. Use past exam questions as examples instead: how this theory appears in the exam, how to recognise it, and a model answer. Place each one at the end of the first chapter where everything it needs has been taught, not in a separate chapter at the end. A scheme to remember an answer follows the same order as the model answer and is in the exam language, because that is what the student will write.
 
 ### Tone: academic and clear
 
@@ -99,7 +99,8 @@ Go through the course map concept by concept and record: need explained, theory 
 
 - no term, symbol or result is used before it is explained, including those that appear only in a table or figure;
 - the last chapters are as careful as the first;
-- the past exams can be solved using only this book.
+- the past exams can be solved using only this book;
+- everything the student asked for or you promised, such as figures or a slow explanation, is there.
 
 Recalculate every number and rerun any code. Rewrite the chapters that fail. Then join the chapters into one PDF with a clickable contents list, and look at every page as an image: the title and all text in the student's script (missing fonts show as boxes), formulas, figures, and examples or tables split across pages. If one PDF tool fails, use another, for example HTML printed through a browser. Leave the original files unchanged.
 
