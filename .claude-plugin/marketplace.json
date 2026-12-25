@@ -1,0 +1,12 @@
+{
+  "name": "myskills",
+  "description": "Study skills for Claude",
+  "owner": { "name": "MYskills" },
+  "plugins": [
+    {
+      "name": "myskills",
+      "source": "./plugins/myskills",
+      "description": "Study skills for Claude, starting with exam-preparation"
+    }
+  ]
+}
