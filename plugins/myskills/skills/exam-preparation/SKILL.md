@@ -1,6 +1,6 @@
 ---
 name: exam-preparation
-description: "Turn course materials (slides, notes, past exams) in any subject into one connected textbook that teaches the course from zero, then tutor from it. Use for exam prep, study guides, 备考, 复习资料, preparar un examen."
+description: "Turn course materials (slides, notes, past exams) in any subject into one connected textbook that teaches the course from zero, then tutor from it. Use for exam prep, study guides and revision notes."
 ---
 
 # Exam preparation

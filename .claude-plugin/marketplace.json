@@ -8,7 +8,7 @@
     {
       "name": "myskills",
       "source": "./plugins/myskills",
-      "description": "Skills for Claude: exam-preparation teaches a course from its materials, teach-me teaches you anything step by step, consolidate-ideas draws a solid idea out of you, understand-me clarifies complex tasks before doing them"
+      "description": "Skills for Claude: exam-preparation teaches a course from its materials, teach-me teaches you anything step by step, consolidate-ideas draws a solid idea out of you, understand-me clarifies complex tasks before doing them, independent-feedback has a separate Claude judge your work"
     }
   ]
 }
