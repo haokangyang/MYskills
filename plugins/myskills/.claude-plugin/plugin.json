@@ -1,6 +1,6 @@
 {
   "name": "myskills",
-  "description": "Study skills for Claude, starting with exam-preparation",
-  "version": "0.1.1",
+  "description": "Skills for Claude: exam-preparation teaches a course from its materials, understand-me clarifies complex tasks before doing them",
+  "version": "0.2.0",
   "license": "MIT"
 }
