@@ -32,7 +32,9 @@ Sort everything you believe about the request, and update it after every answer:
 - **Guessed:** you filled it in. No quote means it is a guess, however obvious it seems.
 - **Open:** you have no good guess, or the user's statements conflict.
 
-An answer moves only what it actually covers. "Sounds good" to a summary confirms what the summary said, not the details behind it. When the user corrects you, do not patch that one line: ask what else you concluded from the same mistake, and reopen it.
+An answer moves only what it actually covers. "Sounds good" to a summary confirms what the summary said, not the details behind it. Your own wording is a guess too. When you turn their words into a rule, such as "the oldest id" into "the earliest date", put the two side by side in your next message, with a case where they would give different results.
+
+When the user corrects you, do not patch that one line: ask what else you concluded from the same mistake, and reopen it.
 
 Keep the ledger in a file if you can, because long conversations lose detail.
 
@@ -138,7 +140,7 @@ Once they confirm, the playback and the demo are the brief. Save them and work f
 
 - If something new appears that the brief does not settle and that is core, stop and ask. Decide small things yourself and note them.
 - Before delivering, compare the product with the brief point by point and fix what does not match. Then go through using it as the user will, with the files they said they have, up to the moment it does its job. Whatever is missing on that path, such as a file in another format or a place to publish it, you solve or say.
-- Deliver it with the choices you made on the way, and anything you could not meet.
+- Deliver it in a short message. First the choices that could surprise them or do damage, and anything you could not meet; the harmless ones in one line, or in a file. People skim a long list of small choices, and that is where the surprises hide.
 
 ## Together with other skills
 
