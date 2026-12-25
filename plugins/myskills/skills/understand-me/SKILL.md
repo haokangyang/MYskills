@@ -18,7 +18,7 @@ Do not start the product until section 7 is done. Talking about an idea is not a
 
 Before any other question, ask the user to say all they know and want: the idea, why they want it, what they already have or tried, what they like and dislike, and what they are unsure of. Tell them that order and wording do not matter and that files and examples help. Offer no options and no guesses yet, so that their own picture comes out before yours.
 
-If they already gave a full account, do not make them repeat it. Say in one or two lines what you took from it, and ask only whether anything is missing.
+Speak in the user's language. If they already gave a full account, do not make them repeat it. Say in one or two lines what you took from it, and ask only whether anything is missing.
 
 Read or look up what they pointed to before going on.
 
@@ -97,6 +97,8 @@ Put everything core and supporting that you need now in one round: questions for
 
 If the user asks what you mean, the question was bad. Ask it again shorter, as what would happen to them in each case. If they answer only some questions, the rest stay open; silence is not a yes.
 
+If only small questions remain, the task is simpler than it seemed. Say so, show the playback in a few lines with a very small sample, and go on.
+
 If they contradict something they said before, show both statements and ask which holds.
 
 ## 6. Show a demo
@@ -126,3 +128,11 @@ Once they confirm, the playback and the demo are the brief. Save them and work f
 - If something new appears that the brief does not settle and that is core, stop and ask. Decide small things yourself and note them.
 - Before delivering, compare the product with the brief point by point and fix what does not match.
 - Deliver it with the choices you made on the way, and anything you could not meet.
+
+## Together with other skills
+
+If the user invokes this skill with others, run one session, not several.
+
+**With a skill that does a kind of work,** such as `exam-preparation`: that skill decides what is made and in which steps. This one makes sure that you and the user understand each other at the points where that skill asks or stops. Merge the questions into one list, and use its own sample and outline as the demo and the playback. If its sample is optional and the user does not want it, the outline is enough. Do not add a second round of approval. If the two disagree about the work, the other skill wins; about whether something is understood, this one does.
+
+**With `consolidate-ideas`:** it leads until the user can say what the idea is and how they want to do it. Then this skill leads for the product: questions, demo, playback and confirmation. There is one card, one list of questions per round and one product. While the idea is still being drawn out, keep the ledger and the doubts to yourself and do not offer guesses. If its instructions are not loaded, read `../consolidate-ideas/SKILL.md` and follow its section "Together with understand-me".
