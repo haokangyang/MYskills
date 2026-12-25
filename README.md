@@ -1,32 +1,49 @@
 # MYskills
 
-Skills for Claude. The instructions are in English; Claude answers in your own language.
+Five skills for [Claude](https://claude.ai). A skill is a set of instructions that Claude follows for one kind of work, so that you do not have to explain it every time. You install them once and get all five.
 
-| Skill | |
+The instructions are in English; Claude answers in your own language.
+
+| If you want to... | Type |
 |---|---|
-| [`exam-preparation`](plugins/myskills/skills/exam-preparation/SKILL.md) | Turns your course materials into one connected textbook that teaches the course from zero, then answers your questions about it |
-| [`teach-me`](plugins/myskills/skills/teach-me/SKILL.md) | Teaches you anything in the chat, one small piece at a time, with or without your own materials, and changes the explanation until it works |
-| [`consolidate-ideas`](plugins/myskills/skills/consolidate-ideas/SKILL.md) | Draws a solid idea out of a spark or loose thoughts, with questions and criticism, until you see how to do it. Then makes it |
-| [`understand-me`](plugins/myskills/skills/understand-me/SKILL.md) | Questions you, and doubts itself, until you both understand a complex task, then makes the product |
-| [`independent-feedback`](plugins/myskills/skills/independent-feedback/SKILL.md) | Separate Claudes, which have not seen your conversation, test your work as your teacher, user or client would and tell you what fails. Uses a lot of tokens |
+| **Prepare an exam.** Turns your slides, notes and past exams into one textbook that teaches the course from zero, then answers your questions | `/exam-preparation` |
+| **Learn anything.** Teaches in the chat, one small piece at a time, and changes the explanation until it works | `/teach-me` |
+| **Work out an idea you do not have clear yet.** Asks and criticises until you see what you want and how to do it, then makes it | `/consolidate-ideas` |
+| **Get a complex task done right.** You know what you want; it makes sure that Claude has understood it before starting | `/understand-me` |
+| **Know if your work is good.** Separate Claudes read it as your teacher or client would, and tell you what fails | `/independent-feedback` |
 
-**exam-preparation**: turns your slides, notes and past exams into a textbook that teaches the course from zero, with each chapter building on the last. You can then ask anything in the same chat. It explains in your language and writes model answers in the exam's language. It needs course materials.
+## Install
 
-**teach-me**: to learn anything, with or without your own materials. It teaches in the chat, one small piece at a time, and uses drawings, animations or interactive pieces only when text is not enough. After each piece you choose: I'm lost, I'll explain it, test me, or go on. It starts only with `/teach-me`.
+On a computer, in the Claude website or desktop app:
 
-**understand-me**: for complex or professional tasks. It lets you tell the whole idea first, asks what matters in rounds, uses examples and contrasts to help you find what you really want, and shows you a small demo, until you both understand the same thing and you are satisfied. Only then does it make the product. It starts only with `/understand-me`.
+1. Open [claude.ai/plugins](https://claude.ai/plugins).
+2. Select **Add › Add marketplace** and enter `haokangyang/MYskills`.
+3. Find **Myskills** and install it. All five skills come with it.
+4. In **Settings › Capabilities**, turn on code execution and file creation. Claude needs it to make files such as PDFs.
 
-**consolidate-ideas**: for unfinished ideas, even a spark. It does not hand you a plan: with questions and criticism it draws the idea out of you, until you see what you want, how to do it and what comes next. Then it makes it. It starts only with `/consolidate-ideas`.
+To check that it worked, type `/teach-me` in a new chat: it should appear in the list.
 
-**independent-feedback**: for finished work, such as homework, slides or a web page. You choose how deep to go, from one to three separate Claudes that know nothing about how it was made. Each has a different job: to use it as the real person would, to judge it against the standard, or to try to break its content. You get the real problems, checked and in order; it does not change your work. It uses a lot of tokens and starts only with `/independent-feedback`.
+If you use Claude through a company or university, an administrator may have to allow it.
 
-**Which one**: if you know what you want and fear that Claude has not understood, `understand-me`; if the idea is still raw, `consolidate-ideas`; with both, the idea is cleared up first and then the task.
+## Try it
 
-**Install (Claude web or desktop)**: open [Plugins](https://claude.ai/plugins), select **Add › Add marketplace**, enter `haokangyang/MYskills` and install the plugin. Also turn on code execution and file creation in Settings › Capabilities.
+- `/teach-me` How do noise-cancelling headphones work?
+- Attach your slides and past exams, then: "Help me prepare for this exam"
+- `/consolidate-ideas` I want to do a presentation about the environment
+- `/understand-me` I need a sales report for a restaurant
+- Attach your finished work, then: `/independent-feedback` My teacher will read this
 
-**Use**: attach your materials and say "help me prepare for this exam"; or type `/understand-me` and say what you want to make.
+## Good to know
+
+- **Usage.** These skills do long, careful work, so they use up your Claude limit faster than a normal question. The heaviest are `independent-feedback`, which asks first how deep to go, and `exam-preparation`, which writes a whole book.
+- **exam-preparation** needs your course materials. Model answers are written in the language of the exam. It is the only one that can also start without its command, when you ask for help with an exam.
+- **teach-me** works with or without your own materials. After each piece you choose: I'm lost, I'll explain it, test me, or go on.
+- **consolidate-ideas and understand-me** can be used together: type both commands. The idea is worked out first, and then the details of the task.
+- **independent-feedback** does not change your work, and its readers are not real people. It is good at finding what is unclear or wrong, not at predicting your mark.
 
 ## Claude Code
+
+Only if you use Claude in the terminal:
 
 ```
 /plugin marketplace add haokangyang/MYskills
