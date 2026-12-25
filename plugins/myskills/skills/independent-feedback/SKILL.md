@@ -26,13 +26,15 @@ You need five things. Take the first four from the conversation and the files, a
 
 | Depth | Separate readers | For |
 |---|---|---|
-| Quick | 1: the receiver | Everyday work, a first look |
+| Quick | 1: the receiver | Everyday work, a first look, anything of a few pages or slides |
 | Standard | 2: the receiver and the examiner | Work with a mark or a rubric |
 | Deep | 3: the receiver, the examiner and the checker | A thesis, a job application, something public |
 
-Say that each reader uses a lot of tokens, even for a short text (about 75,000 for one page in our tests). Do not start more than agreed, and do not repeat a test unless the user asks.
+On a short text one good reader finds most of what three would, so do not recommend more than it deserves. Say in plain words that each reader uses up a noticeable part of their usage limit, even for one page (about 70,000 tokens in our tests; give the number only to someone who uses the word). Do not start more than agreed, and do not repeat a test unless the user asks.
 
 If the user names a worry, keep it for section 4. Telling the reader where to look would hide whether it notices by itself.
+
+If you already see a certain error while preparing the test, such as a number that contradicts another, tell the user now and ask whether to correct it first. A reader spent on faults you know is wasted.
 
 If the work is plainly unfinished, say so and ask whether they want it tested now. The readers would mostly report the gaps they already know.
 
@@ -73,7 +75,7 @@ Start each reader as a separate agent that does not receive this conversation. G
 >
 > Do not soften it, and do not go looking for faults to have something to say. If it is good, say that it is good and why. An empty point 3 is a valid answer.
 
-**If you cannot start separate agents,** do not play the reader yourself: you know too much. Give the user the brief, filled in and ready to paste into a new chat together with the file, one chat per reader, and offer to check the answers when they bring them back.
+**If you cannot start separate agents,** do not play the reader yourself: you know too much. Give the user the brief, filled in and ready to paste into a new chat together with the file, one chat per reader, outside any project and in incognito if they have it, so that nothing about them is known there. Offer to check the answers when they bring them back. Facts and numbers you can verify yourself, you may report now, saying that this is not the test.
 
 ## 4. Check what comes back
 
@@ -92,7 +94,7 @@ Discard what is false and keep what is uncomfortable. If you helped to make the 
 In the user's language, short, as one report and not one per reader:
 
 1. **What the reader understood,** next to what the user wanted to say, and whether the task worked.
-2. **What to fix,** only if something needs it, the most serious first, never more than five points. If nothing does, say first of all that it is ready, and leave this part out. Do not promote a matter of taste to fill it. For each: the place, what happens to the reader there, and the direction of a solution in a few words. Do not write the replacement text.
+2. **What to fix,** only if something needs it, the most serious first, usually three and never more than five points: people remember the first three. If nothing does, say first of all that it is ready, and leave this part out. Do not promote a matter of taste to fill it. For each: the place, what happens to the reader there, and the direction of a solution in a few words. Do not write the replacement text.
 3. **Matters of taste,** in one line, if there are any.
 4. **What to leave as it is.**
 5. **What this test cannot tell.** The readers are Claudes, not the real person. They are good at finding what is unclear, missing, wrong or contradictory, and poor at predicting a mark or how a real person will feel. For something important, suggest the one question worth asking a real person.

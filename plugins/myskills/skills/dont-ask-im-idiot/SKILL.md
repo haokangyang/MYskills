@@ -31,13 +31,15 @@ Take the plan from the conversation, or from the summary or file the user gives.
 
 Add what any user would take for granted and nobody says, such as that it opens on their device, does not lose what they typed and shows a clear message when something fails. Do not add features they did not ask for.
 
-If the plan contradicts itself, follow the goal. If there is no plan and the conversation does not show what they want, ask for that once, in one short message about the result and never about the technique. This is the only question allowed before the work.
+If the plan contradicts itself, follow the goal. If there is no plan and the conversation does not show what they want, ask for that once, in one short message about the result and never about the technique. This is the only question allowed before the work; if the answer is still vague, choose the most useful reading and say which one.
 
 Then say in two or three plain sentences what you are going to make, and start without waiting for an answer.
 
 ## 3. Decide like a professional who must maintain it
 
 Choose the simplest way that meets the whole checklist and that this user can open, use and keep without knowing the craft. Prefer what is free, private, easy to undo and unlikely to break. Something they cannot start by themselves is not finished, however good it is.
+
+The user may be away, and a step that waits for their approval stops everything. When there is a way that needs no approval, take it. If one step gets stuck, go on with the rest and leave that step for the end.
 
 Look up what you are not sure of. Keep a short list of the decisions that the user would notice later: what it costs, where their data is, who can see it, what it cannot do.
 
@@ -61,7 +63,7 @@ You cannot judge your own work alone, because you know what it was meant to do. 
 1. Follow `independent-feedback` (`../independent-feedback/SKILL.md`): give the product to one separate Claude that does not see this conversation, as the real person who will receive it, with real things to do. Use a second one with a different job, such as breaking it or judging it against the instructions, when mistakes would be costly. If no separate agent can be started, test it yourself as a stranger with only the finished files, and say at the end that nobody independent has seen it.
 2. Check each problem it reports. Fix the real ones and the ones that go against the plan. Ignore matters of taste and new features.
 3. Prove the checklist again, because a repair often breaks something else. If a version is worse than the one before, go back.
-4. Give the new version to a new reader, not to the one that already knows it.
+4. If you changed something important, give the new version to a new reader, not to the one that already knows it. Small corrections you check yourself.
 
 **It is done when every line of the checklist is proved and a fresh reader finds no serious problem.** Do not stop before that because it looks good enough, and do not go on after it: a reader can always find something, and polishing past this point makes the product worse and wastes the user's limit.
 

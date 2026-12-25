@@ -17,7 +17,7 @@ Ask only for what is still unknown, in one short message:
 - The exam: date, format, topics that count or are excluded. Fit the length and depth of the book to the time left.
 - The language of the explanations (section 2).
 
-The skill needs course materials. If there are none, say so and stop: a book built on guesses may teach a different course from the one examined.
+The skill needs course materials. If there are none, say so and do not write the book: one built on guesses may teach a different course from the one examined. Do not leave the student with nothing, though. Say what would be enough and how to get it: a classmate's notes, photos of handwriting, past exams, the recommended book with the list of topics, or the public syllabus of the course, which you can look for if they tell you the university and degree.
 
 ## 2. Language
 
