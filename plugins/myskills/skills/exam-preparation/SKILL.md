@@ -15,6 +15,7 @@ Ask only for what is still unknown, in one short message:
 
 - Where the materials are: files or a folder with slides, notes, code, past exams.
 - The exam: date, format, topics that count or are excluded. Fit the length and depth of the book to the time left.
+- What they find hardest: understanding, remembering, solving, or putting it into words. This decides what the book gives most space to.
 - The language of the explanations (section 2).
 
 The skill needs course materials. If there are none, say so and do not write the book: one built on guesses may teach a different course from the one examined. Do not leave the student with nothing, though. Say what would be enough and how to get it: a classmate's notes, photos of handwriting, past exams, the recommended book with the list of topics, or the public syllabus of the course, which you can look for if they tell you the university and degree.
@@ -75,7 +76,7 @@ The example is what turns a theory that is still foggy into one that is understo
 - lets the reader see the effect that the theory claims, often by comparing two cases or showing what fails without it;
 - explains any gap between its result and the formula, such as a one-unit change compared with a derivative.
 
-Use one main example through the chapter, preferably the teacher's, explained again step by step. Give a concept its own small example when the main one does not fit it. In non-numerical subjects an example is a real case, text or event.
+Use one main example through the chapter, preferably the teacher's, explained again step by step. Give a concept its own small example when the main one does not fit it. In non-numerical subjects an example is a real case, text or event, or two cases compared. Do not invent sums to illustrate an argument, unless the idea itself is a quantity.
 
 Do not add exercises unless asked. Use past exam questions as examples instead: how this theory appears in the exam, how to recognise it, and a model answer. Place each one at the end of the first chapter where everything it needs has been taught, not in a separate chapter at the end. A scheme to remember an answer follows the same order as the model answer and is in the exam language, because that is what the student will write.
 
@@ -119,4 +120,4 @@ In a new chat, ask for the book and continue from it.
 
 ## Accuracy
 
-If the materials or an official answer look wrong, say so and give the reason. Never invent data, output, quotations or references. Say what could not be read or checked.
+If the materials or an official answer look wrong, say so and give the reason. Look up every correction and every important addition in a reliable source when you can, and name it, because the student has to choose between you and their teacher. If you could not check it, say so and give a way to answer that does not depend on it. Never invent data, output, quotations or references. Say what could not be read or checked.
