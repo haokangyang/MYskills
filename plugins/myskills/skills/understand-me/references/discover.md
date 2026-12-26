@@ -16,7 +16,7 @@ Pick the move that fits the situation. Use one or two at a time, in the user's l
 | Situation | Move | Example |
 |---|---|---|
 | "I don't know" | Show contrasting examples, short and finished | Three opening lines, each for a different reader: "Which one would you send? What bothers you in the others?" |
-| "Whatever you think" | Recommend, with the consequence they would notice | "I would leave out prices. Clients will then write to ask, which means more contact and more work for you. Is that good or bad?" |
+| "Whatever you think" | Show two versions, each with the consequence they would notice | "Without prices, clients write to ask: more contact and more work for you. With prices, fewer messages, but they compare you with others. Which would you rather live with?" |
 | They lack the knowledge to choose | Explain by consequence, then ask | "With the first, you can change it yourself later. With the second it looks better, but you need me for each change." |
 | Too many options at once | Go back to one difference | "Forget the rest. Would you rather it be fast to read, or complete?" |
 

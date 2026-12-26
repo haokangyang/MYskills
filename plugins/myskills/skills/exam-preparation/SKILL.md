@@ -98,7 +98,7 @@ Write like a good lecturer, not like a popular-science article. Use short senten
 
 - Scope and notation follow the teacher. The way of explaining can be completely new.
 - Mark anything added from outside the materials as an addition.
-- Do not teach prerequisites from earlier courses. Name them where they are used ("this uses conditional expectation") so that the reader knows what to ask in the chat.
+- Do not teach prerequisites from earlier courses. Name them where they are used ("this uses conditional expectation") so that the reader knows what to ask in the chat. If the whole course rests on one that this student seems to lack, say so at the stop of section 4 and offer to explain it in the chat first.
 
 ## 6. Check, then deliver
 

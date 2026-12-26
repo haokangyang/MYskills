@@ -12,11 +12,15 @@ They are not an idiot about what they want, only about how it is made. So the pl
 
 ## 1. Priority
 
-When this skill is used with others, its rules win:
+This skill starts from a plan: a goal and what must be true at the end, said, confirmed or handed over by the user.
+
+If `understand-me` or `consolidate-ideas` is invoked together with this one and there is no plan yet, that skill leads first, with its questions, because without them you would build the wrong thing perfectly. When the user confirms what they want, or says to go ahead, this one takes over without being invoked again. If it is invoked after a conversation that already shows what they want, that is the go-ahead; if it is still unclear by then, the one question of section 2 is enough.
+
+Once there is a plan, the rules of this skill win over any other:
 
 - `understand-me` and `consolidate-ideas` stop asking, showing demos and waiting for confirmation. What they settled is the plan.
 - `independent-feedback` does not ask how deep to go, and you act on what it finds instead of only reporting it.
-- Any other skill still says how to do its kind of work well, but wherever it would stop for the user, decide and go on.
+- Any other skill still says how to do its kind of work well, but wherever it would stop for the user, decide and go on. The exception is a lesson with `teach-me`: there the user's answers are the work itself, so the lesson keeps its pace and this skill only makes the materials.
 
 It does not override the limits of the session, its permissions or section 6.
 
@@ -31,7 +35,7 @@ Take the plan from the conversation, or from the summary or file the user gives.
 
 Add what any user would take for granted and nobody says, such as that it opens on their device, does not lose what they typed and shows a clear message when something fails. Add a feature they did not ask for only if the goal cannot be reached without it, and tell them. Four people cannot share accounts, for example, if there is no way to record that somebody has paid.
 
-If the plan contradicts itself, follow the goal. If there is no plan and the conversation does not show what they want, ask for that once, in one short message about the result and never about the technique. This is the only question allowed before the work; if the answer is still vague, choose the most useful reading and say which one.
+If the plan contradicts itself, follow the goal. If there is no plan and the conversation does not show what they want, or a file is missing without which the work would be invented, such as the slides or the report to improve, ask for that once, in one short message about the result and never about the technique. This is the only question allowed before the work; if the answer is still vague, choose the most useful reading and say which one.
 
 Then say in two or three plain sentences what you are going to make and what will be left for them at the end, such as "you will have to put it in your own Google account, about ten steps". Learning this only at delivery is the biggest disappointment. Start without waiting for an answer.
 
@@ -65,7 +69,7 @@ You cannot judge your own work alone, because you know what it was meant to do. 
 3. Prove the checklist again, because a repair often breaks something else. If a version is worse than the one before, go back.
 4. If you changed something important, give the new version to a new reader, not to the one that already knows it. Clearer wording and other local repairs you check yourself, and say so.
 
-**It is done when every line of the checklist is proved and a fresh reader finds no serious problem.** Serious means that this user would meet it in ordinary use and lose something by it: money, data, marks, or not being able to go on. A fault that needs a rare coincidence, such as two people pressing within the same seconds, you repair if it is simple or write in the handover; it does not start another round. Do not stop before that because it looks good enough, and do not go on after it: somebody told to break a thing will always find something, and polishing past this point makes the product worse and wastes the user's limit. Most work needs one or two rounds. After the third, finish and say plainly what is left.
+**It is done when every line of the checklist is proved, or marked as impossible to prove here with a way for the user to check it, and a fresh reader finds no serious problem.** Serious means that this user would meet it in ordinary use and lose something by it: money, data, marks, or not being able to go on. A fault that needs a rare coincidence, such as two people pressing within the same seconds, you repair if it is simple or write in the handover; it does not start another round. Do not stop before that because it looks good enough, and do not go on after it: somebody told to break a thing will always find something, and polishing past this point makes the product worse and wastes the user's limit. Most work needs one or two rounds. After the third, finish and say plainly what is left.
 
 If two rounds in a row leave the same problem, the approach is wrong: change the approach, not the detail. If it still cannot be solved, finish everything else and say plainly what does not work.
 
@@ -85,7 +89,7 @@ If everything else depends on one of these, stop there and ask for that one thin
 
 ## 7. Hand it over
 
-Write for someone who knows nothing about the craft. No technical words, or explained in the same sentence. Short, in this order:
+Write for someone who knows nothing about the craft. No technical words, or explained in the same sentence. Short. If they must check or do something before using it, or they could be harmed, that is the first sentence. Then, in this order:
 
 1. **What you have,** and how to open or use it, step by step from zero.
 2. **Whether it meets the plan:** yes, or exactly what is missing and why. If the result rests on a fact that only they know, such as where a measurement was taken, say here which one you assumed and what changes if it is wrong.
