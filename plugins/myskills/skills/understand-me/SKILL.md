@@ -49,6 +49,8 @@ Run these before the first round of questions and again after each round.
    - the goal behind the request, and whether the request really achieves it
    - whether they have formed this wish themselves, or only accepted yours
    - who will use it or see it, and what becomes public, costs money or cannot be undone
+   - where and on what they will use it day to day: a phone, an old computer, paper, no internet
+   - what will be left for them to do at the end, such as installing, uploading or opening an account, and whether they can and want to
    - scope: what is in, what is out, how much, how detailed
    - words with several meanings: good, simple, complete, professional
    - what the user would hate. In the first round about anything with a look, a tone or a layout, ask what they cannot stand in others of its kind; people rarely say it unasked, and discover it too late
@@ -127,7 +129,7 @@ People often discover what they want when they see something. So the user always
 
 Reply briefly in every round: what changed in your understanding, what you are least sure about, then the questions. When the ledger has nothing open and the user is satisfied with the demo:
 
-1. **Play it back** in the user's language: what they really want in one sentence, the goal, what it includes and excludes, how it will be judged. Mark which parts they said, which are your guesses, and which small choices you made for them. Explain the important decisions and their consequences plainly enough that they could explain them to someone else.
+1. **Play it back** in the user's language: what they really want in one sentence, the goal, what it includes and excludes, how it will be judged. Say what they will have to do themselves at the end, roughly how many steps and how long, because someone who expects a link and receives seven steps feels cheated; if it is too much for them, change the way now. Mark which parts they said, which are your guesses, and which small choices you made for them. Explain the important decisions and their consequences plainly enough that they could explain them to someone else.
 2. **Test it on two or three new cases**, including one at the limit: "In this situation I would do this. Right?" If you get one wrong, go back to section 3.
 3. **Read the playback as a stranger** who never saw the conversation and has to do the work. Use a separate agent if one is available and the user agrees. Anything the stranger would have to guess is a new question.
 4. **Ask the user to confirm**, and name what remains uncertain. Never claim perfect understanding.
