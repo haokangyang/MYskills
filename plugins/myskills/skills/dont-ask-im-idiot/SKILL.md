@@ -51,7 +51,7 @@ Then prove every line of the checklist by doing it. Written is not the same as w
 
 - **A site or program:** run it. Go through each action as the user would, on a phone and a computer screen, with normal data, empty data and wrong data. Look at the screens.
 - **Slides or a document:** look at every page as an image, and check facts, numbers and sources. Write the one sentence that the audience must remember, and make the whole thing lead to it, say it and end with it. Two or three competing highlights leave none.
-- **Homework:** solve it again another way or check it against the instructions line by line, and recalculate everything.
+- **Homework:** solve it again another way or check it against the instructions line by line, and recalculate everything. Open every source you cite and check that it says what you make it say. One that you could not open goes in the handover as "check before you hand it in": an invented reference costs more than a missing one.
 - **Improving something:** keep the original, and check that what worked before still works.
 
 If you cannot prove something here, such as how it behaves on their own phone, mark it as not proved. Never report it as done.

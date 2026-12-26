@@ -82,6 +82,10 @@ Use one main example through the chapter, preferably the teacher's, explained ag
 
 Do not add exercises unless asked. Use past exam questions as examples instead: how this theory appears in the exam, how to recognise it, and a model answer. Place each one at the end of the first chapter where everything it needs has been taught, not in a separate chapter at the end. A scheme to remember an answer follows the same order as the model answer and is in the exam language, because that is what the student will write.
 
+When one small case can explain several ideas, bring it back each time: a reader who already knows it sees at once what is new.
+
+Mark as optional, at its beginning, any proof or section that goes further than the exam needs. End the book with one page for the last day: the formulas or facts to remember, the pairs that are easily confused, and the first sentence of each type of answer.
+
 ### Tone: academic and clear
 
 Write like a good lecturer, not like a popular-science article. Use short sentences, one new idea at a time and explicit reasoning, without losing rigour. Motivate with a problem from the subject itself. Avoid jokes, slogans, praise, and phrases such as "obviously".

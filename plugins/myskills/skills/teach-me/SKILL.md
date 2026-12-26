@@ -57,7 +57,7 @@ Most pieces need only text and an example. Before making anything else, ask what
 | What to come back to later | A one-page summary they can keep |
 
 - Say before it what to watch, and after it what they have just seen and why.
-- Check that it shows the truth: test the values at both ends and at the points you mention.
+- Check that it shows the truth: test the values at both ends and at the points you mention. Look at it yourself on a phone-sized screen, and make sure the change can be seen without reading the numbers. An axis that rescales itself hides that something became narrower or bigger, so keep the scale fixed.
 - A video costs much more time and usage. Offer it, and make it only if they say yes.
 - Use what this session offers. If there is no tool for one form, use the next simplest: an interactive page, a drawing, a table.
 
