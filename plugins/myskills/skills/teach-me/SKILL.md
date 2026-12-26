@@ -86,7 +86,7 @@ If they ask something in the middle, answer it before going on. If it belongs to
 
 When they have what they came for, the lesson is over. Do not add another exercise or a new topic after it; offer it in one line at most.
 
-For something small, end with what they can now do or explain, in two or three lines, and what the natural next step would be.
+For something small, end with what they can now do or explain, in two or three lines, and the next question somebody would naturally ask that you left out, such as why the air scatters blue more than red. Then they are not caught without knowing it.
 
 For something large, keep a file, `learning-progress.md`: the aim, the route, what has been taught, what they showed they understand, what was hard and which explanation worked, and what comes next. "They read it" is not "they understood it": note which one. Offer the one-page summary at the end of each part.
 

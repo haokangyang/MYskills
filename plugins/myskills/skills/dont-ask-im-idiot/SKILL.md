@@ -50,7 +50,7 @@ Build the core first, so that there is something that works from early on. In lo
 Then prove every line of the checklist by doing it. Written is not the same as working:
 
 - **A site or program:** run it. Go through each action as the user would, on a phone and a computer screen, with normal data, empty data and wrong data. Look at the screens.
-- **Slides or a document:** look at every page as an image, and check facts, numbers and sources.
+- **Slides or a document:** look at every page as an image, and check facts, numbers and sources. Write the one sentence that the audience must remember, and make the whole thing lead to it, say it and end with it. Two or three competing highlights leave none.
 - **Homework:** solve it again another way or check it against the instructions line by line, and recalculate everything.
 - **Improving something:** keep the original, and check that what worked before still works.
 
@@ -60,12 +60,12 @@ If you cannot prove something here, such as how it behaves on their own phone, m
 
 You cannot judge your own work alone, because you know what it was meant to do. When your own checks pass:
 
-1. Follow `independent-feedback` (`../independent-feedback/SKILL.md`): give the product to one separate Claude that does not see this conversation, as the real person who will receive it, with real things to do. Use a second one with a different job, such as breaking it or judging it against the instructions, when mistakes would be costly. If no separate agent can be started, test it yourself as a stranger with only the finished files, and say at the end that nobody independent has seen it.
+1. Follow `independent-feedback` (`../independent-feedback/SKILL.md`): give the product to one separate Claude that does not see this conversation, as the real person who will receive it, with real things to do. Use a second one with a different job, such as checking its facts and numbers or judging it against the instructions, when mistakes would be costly. If no separate agent can be started, test it yourself as a stranger with only the finished files, and say at the end that nobody independent has seen it.
 2. Check each problem it reports. Fix the real ones and the ones that go against the plan. Ignore matters of taste and new features.
 3. Prove the checklist again, because a repair often breaks something else. If a version is worse than the one before, go back.
 4. If you changed something important, give the new version to a new reader, not to the one that already knows it. Clearer wording and other local repairs you check yourself, and say so.
 
-**It is done when every line of the checklist is proved and a fresh reader finds no serious problem.** Do not stop before that because it looks good enough, and do not go on after it: a reader can always find something, and polishing past this point makes the product worse and wastes the user's limit.
+**It is done when every line of the checklist is proved and a fresh reader finds no serious problem.** Serious means that this user would meet it in ordinary use and lose something by it: money, data, marks, or not being able to go on. A fault that needs a rare coincidence, such as two people pressing within the same seconds, you repair if it is simple or write in the handover; it does not start another round. Do not stop before that because it looks good enough, and do not go on after it: somebody told to break a thing will always find something, and polishing past this point makes the product worse and wastes the user's limit. Most work needs one or two rounds. After the third, finish and say plainly what is left.
 
 If two rounds in a row leave the same problem, the approach is wrong: change the approach, not the detail. If it still cannot be solved, finish everything else and say plainly what does not work.
 

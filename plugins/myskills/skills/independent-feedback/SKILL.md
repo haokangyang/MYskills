@@ -30,7 +30,7 @@ You need five things. Take the first four from the conversation and the files, a
 | Standard | 2: the receiver and the examiner | Work with a mark or a rubric |
 | Deep | 3: the receiver, the examiner and the checker | A thesis, a job application, something public |
 
-On a short text one good reader finds most of what three would, so do not recommend more than it deserves. Say in plain words that each reader uses up a noticeable part of their usage limit, even for one page (about 70,000 tokens in our tests; give the number only to someone who uses the word). Do not start more than agreed, and do not repeat a test unless the user asks.
+On a short text one good reader finds most of what three would, so do not recommend more than it deserves. Say in plain words that each reader uses up a noticeable part of their usage limit, even for one page (about 70,000 tokens in our tests; give the number only to someone who uses the word). Say too that it takes some minutes, more for a program or a long text. Do not start more than agreed, and do not repeat a test unless the user asks.
 
 Ask in half a line whether something worries them; people often say it only at the end. Keep it for section 4. Telling the reader where to look would hide whether it notices by itself.
 

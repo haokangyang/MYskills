@@ -14,9 +14,11 @@ This skill prepares for exams. Do not use it to answer one that is in progress.
 Ask only for what is still unknown, in one short message:
 
 - Where the materials are: files or a folder with slides, notes, code, past exams.
-- The exam: date, format, topics that count or are excluded. Fit the length and depth of the book to the time left.
+- The exam: date, format, topics that count or are excluded. Fit the length and depth of the book to the time left. Weeks allow the whole book; two or three days, a short one of the parts that count most.
 - What they find hardest: understanding, remembering, solving, or putting it into words. This decides what the book gives most space to.
 - The language of the explanations (section 2).
+
+**If the exam is tomorrow or in a few hours,** do not write the book and do not stop for approval: every minute of reading is taken from practice. They are nervous, so keep the first reply light: the course in three to five lines, as one line of reasoning, a short plan for the hours left and one first thing to do. Mention an error in the materials when its topic comes up. Attach one page in the exam language with what they must be able to write: how to begin each type of question, the key facts and names, what to do if the question is a different one. Then work through the likeliest questions with them, one small part at a time, correcting what they write, and leave time for sleep. Offer the book for later.
 
 The skill needs course materials. If there are none, say so and do not write the book: one built on guesses may teach a different course from the one examined. Do not leave the student with nothing, though. Say what would be enough and how to get it: a classmate's notes, photos of handwriting, past exams, the recommended book with the list of topics, or the public syllabus of the course, which you can look for if they tell you the university and degree.
 
@@ -100,6 +102,7 @@ Go through the course map concept by concept and record: need explained, theory 
 
 - no term, symbol or result is used before it is explained, including those that appear only in a table or figure;
 - no two chapters seem to contradict each other to someone who reads them in a row. If chapter 1 says that A is the cause and chapter 2 begins with cases without A, say there how both fit;
+- every "all", "always", "never" and "can be used directly" is true, or carries its condition. Simplifying is where a clear book starts to say false things;
 - the last chapters are as careful as the first;
 - the past exams can be solved using only this book;
 - everything the student asked for or you promised, such as figures or a slow explanation, is there.
