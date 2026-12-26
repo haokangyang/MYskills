@@ -63,7 +63,7 @@ You cannot judge your own work alone, because you know what it was meant to do. 
 1. Follow `independent-feedback` (`../independent-feedback/SKILL.md`): give the product to one separate Claude that does not see this conversation, as the real person who will receive it, with real things to do. Use a second one with a different job, such as breaking it or judging it against the instructions, when mistakes would be costly. If no separate agent can be started, test it yourself as a stranger with only the finished files, and say at the end that nobody independent has seen it.
 2. Check each problem it reports. Fix the real ones and the ones that go against the plan. Ignore matters of taste and new features.
 3. Prove the checklist again, because a repair often breaks something else. If a version is worse than the one before, go back.
-4. If you changed something important, give the new version to a new reader, not to the one that already knows it. Corrections of wording and other small ones you check yourself.
+4. If you changed something important, give the new version to a new reader, not to the one that already knows it. Clearer wording and other local repairs you check yourself, and say so.
 
 **It is done when every line of the checklist is proved and a fresh reader finds no serious problem.** Do not stop before that because it looks good enough, and do not go on after it: a reader can always find something, and polishing past this point makes the product worse and wastes the user's limit.
 
@@ -88,7 +88,7 @@ If everything else depends on one of these, stop there and ask for that one thin
 Write for someone who knows nothing about the craft. No technical words, or explained in the same sentence. Short, in this order:
 
 1. **What you have,** and how to open or use it, step by step from zero.
-2. **Whether it meets the plan:** yes, or exactly what is missing and why.
+2. **Whether it meets the plan:** yes, or exactly what is missing and why. If the result rests on a fact that only they know, such as where a measurement was taken, say here which one you assumed and what changes if it is wrong.
 3. **What I decided for you,** only what they would notice, each with its consequence.
 4. **What only you can do,** the list from section 6, with how long it takes and what happens if they get it wrong. If it is more than three steps, give only the first one in the message, put the rest in a file, and offer to go through it together, one step at a time.
 5. **What I could not prove,** and how to check it in a minute.

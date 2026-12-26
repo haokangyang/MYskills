@@ -70,7 +70,7 @@ Reading something clear feels like understanding it, and often is not. So end ea
 - **C. Test me:** a question or a new case
 - **D. Go on**
 
-Write it in their language and in few words, as a list only the first time. After that, one natural line is enough ("shall I test you, or go on?"), and none at all when your message already ends with something for them to do. A menu under every message feels like a form.
+Without buttons, do not print it as a list of letters, which feels like a phone menu: one natural line in their language is enough, "shall I test you, do you want to tell it to me, or go on? And if you got lost, say where". Leave it out when your message already ends with something for them to do.
 
 D is always fine, but "got it, go on" is often said by someone who has not got it. So when the next piece depends on this one, open it with a small guess that only works if they did understand.
 
@@ -83,6 +83,8 @@ D is always fine, but "got it, go on" is often said by someone who has not got i
 If they ask something in the middle, answer it before going on. If it belongs to a later piece, give the short answer and say when it comes.
 
 ## 6. Finish, or continue another day
+
+When they have what they came for, the lesson is over. Do not add another exercise or a new topic after it; offer it in one line at most.
 
 For something small, end with what they can now do or explain, in two or three lines, and what the natural next step would be.
 

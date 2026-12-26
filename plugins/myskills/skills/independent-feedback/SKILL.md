@@ -21,7 +21,7 @@ You need five things. Take the first four from the conversation and the files, a
 - **The work:** the final file or text.
 - **The reader:** who they are, what they know about the subject and what they want from it. A role, not a real person: "a strict second-year statistics lecturer", without a name.
 - **The situation:** how they will meet it. A teacher with thirty more to mark, a classmate who sees each slide once, an uncle with two minutes on a phone.
-- **The standard:** the instructions, rubric or limits, if they exist. Without one, say in the feedback that the standard was assumed.
+- **The standard:** the instructions, rubric, advert or limits, if they exist. Compare the work with them yourself before starting any reader: it often finds the most serious problem at no cost. Until you have asked for them, do not say that the work looks free of errors. Without one, say in the feedback that the standard was assumed.
 - **The depth:** always ask, and recommend one according to what is at stake.
 
 | Depth | Separate readers | For |
@@ -32,7 +32,7 @@ You need five things. Take the first four from the conversation and the files, a
 
 On a short text one good reader finds most of what three would, so do not recommend more than it deserves. Say in plain words that each reader uses up a noticeable part of their usage limit, even for one page (about 70,000 tokens in our tests; give the number only to someone who uses the word). Do not start more than agreed, and do not repeat a test unless the user asks.
 
-If the user names a worry, keep it for section 4. Telling the reader where to look would hide whether it notices by itself.
+Ask in half a line whether something worries them; people often say it only at the end. Keep it for section 4. Telling the reader where to look would hide whether it notices by itself.
 
 If you already see a certain error while preparing the test, such as a number that contradicts another, tell the user now and ask whether to correct it first. A reader spent on faults you know is wasted.
 

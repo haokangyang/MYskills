@@ -62,7 +62,7 @@ Each chapter opens with what the reader already has, what it cannot do yet, and 
 
 Teach each concept in this order. It is an order of thought, not four headings to repeat: a book where every section has the same subtitles reads like a form.
 
-1. **Why it is needed:** the problem that earlier concepts leave open.
+1. **Why it is needed:** the problem that earlier concepts leave open, shown on a concrete case with its numbers or facts. A first page made only of symbols loses the reader before the example arrives.
 2. **Theory:** the precise statement in the teacher's notation, what each part means, and the reasoning with no skipped steps.
 3. **Example.**
 4. **Back to the theory:** one or two sentences saying which part of the theory the example has just shown.
@@ -76,7 +76,7 @@ The example is what turns a theory that is still foggy into one that is understo
 - lets the reader see the effect that the theory claims, often by comparing two cases or showing what fails without it;
 - explains any gap between its result and the formula, such as a one-unit change compared with a derivative.
 
-Use one main example through the chapter, preferably the teacher's, explained again step by step. Give a concept its own small example when the main one does not fit it. In non-numerical subjects an example is a real case, text or event, or two cases compared. Do not invent sums to illustrate an argument, unless the idea itself is a quantity.
+Use one main example through the chapter, preferably the teacher's, explained again step by step. Give a concept its own small example when the main one does not fit it. In non-numerical subjects an example is a real case, text or event, or two cases compared. Do not invent sums to illustrate an argument. If the idea itself is a quantity, such as a relative price, one small calculation is enough, and do not come back to it.
 
 Do not add exercises unless asked. Use past exam questions as examples instead: how this theory appears in the exam, how to recognise it, and a model answer. Place each one at the end of the first chapter where everything it needs has been taught, not in a separate chapter at the end. A scheme to remember an answer follows the same order as the model answer and is in the exam language, because that is what the student will write.
 
@@ -99,6 +99,7 @@ Write like a good lecturer, not like a popular-science article. Use short senten
 Go through the course map concept by concept and record: need explained, theory complete, example present, example linked back. Then check that:
 
 - no term, symbol or result is used before it is explained, including those that appear only in a table or figure;
+- no two chapters seem to contradict each other to someone who reads them in a row. If chapter 1 says that A is the cause and chapter 2 begins with cases without A, say there how both fit;
 - the last chapters are as careful as the first;
 - the past exams can be solved using only this book;
 - everything the student asked for or you promised, such as figures or a slow explanation, is there.

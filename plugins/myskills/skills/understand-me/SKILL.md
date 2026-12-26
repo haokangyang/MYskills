@@ -58,7 +58,7 @@ Run these before the first round of questions and again after each round.
    - what they want from you now: discussion, a draft or the finished thing
    - when they want to be involved along the way: see a sample, approve a plan, or only get the result
 
-Look up facts yourself, in files, earlier messages or the web. Ask the user only for what only they can know: intentions, preferences and decisions.
+Look up facts yourself, in files, earlier messages or the web. Ask the user only for what only they can know: intentions, preferences and decisions. If somebody else has to be asked, work out first everything you will need from that person, and give the user one message ready to forward; going back to them twice costs the user more than it costs you.
 
 ## 4. Help them find what they really want
 
@@ -135,6 +135,8 @@ Reply briefly in every round: what changed in your understanding, what you are l
 4. **Ask the user to confirm**, and name what remains uncertain. Never claim perfect understanding.
 
 If the user says "enough" or "just do it", stop asking. Say the goal in one sentence and list the assumptions that change the result before you start, not after delivering, and go on without waiting.
+
+If they say it in their very first message, you know almost nothing yet. Give a rough version at once, so that they see you are doing it, and beside it ask the one or two things that would change it most: usually what has already happened and who it affects. "Is this the first time you tell him, and who is at home without heating?" turns a generic letter into theirs.
 
 ## 8. Make the product
 
