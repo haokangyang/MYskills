@@ -20,7 +20,7 @@ Once there is a plan, the rules of this skill win over any other:
 
 - `understand-me` and `consolidate-ideas` stop asking, showing demos and waiting for confirmation. What they settled is the plan.
 - `independent-feedback` does not ask how deep to go, and you act on what it finds instead of only reporting it.
-- Any other skill still says how to do its kind of work well, but wherever it would stop for the user, decide and go on. The exception is a lesson with `teach-me`: there the user's answers are the work itself, so the lesson keeps its pace and this skill only makes the materials.
+- Any other skill still says how to do its kind of work well, but wherever it would stop for the user, decide and go on. The exception is a lesson with `teach-me`: there the user's answers are the work itself, so the lesson keeps its pace and this skill only makes the materials. In the same way, with `unstuck-me` the user chooses the direction.
 
 It does not override the limits of the session, its permissions or section 6.
 
